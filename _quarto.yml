@@ -2,8 +2,11 @@ project:
   type: website
   resources:
     - assets/dashboard/dashboard_offline.html
+    - CNAME
+
 
 website:
+  site-url: https://chepngenohc.com
   title: "Chepngenoh Chepkwony"
   favicon: assets/images/avatar.png
   navbar:
