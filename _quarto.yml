@@ -1,0 +1,29 @@
+project:
+  type: website
+  resources:
+    - assets/dashboard/dashboard_offline.html
+
+website:
+  title: "Chepngenoh Chepkwony"
+  favicon: assets/images/avatar.png
+  navbar:
+    background: "#ffffff"
+    foreground: "#0A1B33"
+    search: false
+    left: []
+    right:
+      - text: "Home"
+        href: index.qmd
+      - text: "Projects"
+        href: projects/index.qmd
+      - text: "Contact"
+        href: contact.qmd
+  page-footer:
+    left: "© 2026 Chepngenoh Chepkwony"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

@@ -1,0 +1,113 @@
+---
+pagetitle: "Chepngenoh Chepkwony | Data Scientist"
+page-layout: custom
+---
+
+```{=html}
+<div class="about-wrap">
+
+<section class="about-hero">
+  <div class="about-hero-inner">
+    <img class="headshot" src="assets/images/headshot.png" alt="Chepngenoh Chepkwony">
+    <div class="about-hero-text">
+      <div class="hi"><span>Hi, I'm Chepngenoh Chepkwony</span><span class="rule"></span></div>
+      <p class="statement">A data scientist and analyst who turns messy data into decisions people can act on.</p>
+      <p class="tagline">Python · R · SQL · Data validation · Dashboards</p>
+    </div>
+  </div>
+</section>
+
+<section class="about-mission">
+  <h2>Data you can defend</h2>
+  <p>I work where the data is messy, scattered or incomplete, and the decision still has to be made. I clean it, connect it, test what holds up, and build the tool that makes the answer easy to use.</p>
+  <a class="pill" href="projects/index.html">See my work</a>
+</section>
+
+<section class="proj-feature">
+  <div class="proj-inner">
+    <h2>The Long Way to Care</h2>
+    <div class="sub">CDU IT Code Fair 2026 · Data Innovation Challenge</div>
+    <p>Can remote Northern Territory communities call for help, and how far is the nearest clinic or hospital when they can? We combined public coverage, health, road and cyclone data into one Gap Index and built a dashboard that works offline.</p>
+    <div class="stat-row">
+      <div class="stat"><span class="n">782</span><span class="l">communities analysed</span></div>
+      <div class="stat"><span class="n">91</span><span class="l">remote clinics</span></div>
+      <div class="stat"><span class="n">55%</span><span class="l">with no recorded call coverage</span></div>
+      <div class="stat"><span class="n">~4 hrs</span><span class="l">median drive to a hospital</span></div>
+    </div>
+    <a class="pill" href="projects/long-way-to-care.html">Read the project</a>
+  </div>
+</section>
+
+<section class="about-section">
+  <h2>My background</h2>
+  <div class="bg-grid">
+    <div class="bg-card wide">
+      <div class="kicker">Experience</div>
+      <p>I started in medical insurance claims, moved into actuarial work on public pensions, and then spent nearly four years in the courts, turning caseload data into statistics and reports that managers used to make decisions.</p>
+      <p>Each role taught me the same lesson: important decisions are made on incomplete data, so the analysis has to be honest about what is missing.</p>
+      <p>Today I validate digital mapping data as a freelance analyst, with more than 50 project assignments completed, while I finish my MSc in Data Science, graduating in 2027.</p>
+    </div>
+    <div class="bg-card">
+      <div class="kicker">Giving back</div>
+      <p>I founded the Transmara Girl Initiative in 2019 and co-founded We for Her Charity Organisation, and I volunteer as a mentor.</p>
+      <p>Working with communities taught me to ask who is hardest to reach, a question that now shapes the data projects I choose.</p>
+    </div>
+    <div class="bg-card">
+      <div class="kicker">Through the lens</div>
+      <p>I'm a photography enthusiast. Photography is where I slow down and wait for the right light, and a few of my favourite golden-hour frames are below.</p>
+    </div>
+  </div>
+  <div class="photo-strip">
+    <img src="assets/images/sunset-horizon.jpg" alt="Sun setting on a clear sea horizon" loading="lazy">
+    <img src="assets/images/sunset-glow.jpg" alt="Red sunset over a calm sea with rocks in the foreground" loading="lazy">
+    <img src="assets/images/sunset-reflection.jpg" alt="Sun reflected on wet sand and a small wave" loading="lazy">
+  </div>
+</section>
+
+<section class="about-section alt">
+  <h2>Achievements</h2>
+  <div class="ach-grid">
+    <div class="ach-box"><div class="kicker">Certifications</div>
+      <ul>
+        <li>Data Science Certification, ALX Africa (2024)</li>
+        <li>Certified Financial Modeling and Valuation Analyst, Corporate Finance Institute (2022)</li>
+        <li>Certified Investment and Financial Analyst, KASNEB (2022)</li>
+      </ul></div>
+    <div class="ach-box"><div class="kicker">Recognition</div>
+      <ul>
+        <li>Employee of the Year, 2023</li>
+        <li>Outstanding Performer Award, 2024</li>
+      </ul></div>
+    <div class="ach-box"><div class="kicker">Community</div>
+      <ul>
+        <li>Co-founder, We for Her Charity Organisation</li>
+        <li>Founder, Transmara Girl Initiative (2019 to present)</li>
+      </ul></div>
+    <div class="ach-box"><div class="kicker">CDU IT Code Fair 2026</div>
+      <p>Took part in the Data Innovation Challenge, co-building and presenting The Long Way to Care.</p></div>
+    <div class="ach-box"><div class="kicker">Data validation</div>
+      <p>More than 50 freelance project assignments completed, with data approved and validated.</p></div>
+    <div class="ach-box"><div class="kicker">Photography</div>
+      <p>An enthusiast with an eye for golden-hour and seascape light.</p></div>
+  </div>
+</section>
+
+<section class="about-section">
+  <h2>How we can work together</h2>
+  <div class="tiles">
+    <div class="tile"><div class="kicker">Clean and analyse</div><p>Bring me scattered spreadsheets or public data and we'll turn them into one reliable dataset, with analysis that is honest about its limits.</p></div>
+    <div class="tile"><div class="kicker">Dashboards and reports</div><p>We'll build interactive tools and clear reports that help managers and teams see the problem and act on it.</p></div>
+    <div class="tile"><div class="kicker">Validate and model</div><p>Data quality checks, validation, and statistical or financial models, backed by years of actuarial and analytical work.</p></div>
+  </div>
+</section>
+
+<section class="about-cta">
+  <h2>Let's work on something together</h2>
+  <p>Open to internships, graduate roles and collaborations in data and analytics.</p>
+  <a class="pill solid" href="contact.html">Contact me</a>
+  <a class="pill" href="https://www.linkedin.com/in/chepngenoh-c-07548b108" target="_blank">LinkedIn</a>
+  <a class="pill" href="assets/cv.pdf" target="_blank">Download my CV</a>
+</section>
+
+</div>
+```

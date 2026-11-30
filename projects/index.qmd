@@ -1,0 +1,14 @@
+---
+title: "Projects"
+---
+
+## The Long Way to Care
+**CDU IT Code Fair 2026 · Python, pandas, data cleaning, EDA, composite index, offline HTML dashboard**
+
+Ranking how cut off 782 remote NT communities are from emergency help, using public data, and presenting it in a dashboard that runs offline.
+
+[Read the project →](long-way-to-care.qmd)
+
+---
+
+*More projects coming soon.*

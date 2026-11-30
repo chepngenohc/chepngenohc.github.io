@@ -1,0 +1,91 @@
+---
+title: "The Long Way to Care"
+subtitle: "Can remote NT communities reach help when they need it?"
+---
+
+*CDU IT Code Fair 2026, Data Innovation Challenge. Team project with Cynthia Ebele Ikegbunam.*
+
+In remote Northern Territory communities, reaching a clinic can mean hours on the road, and calling for help depends on a phone signal that many communities may not have. We brought together public coverage, health-service, road and cyclone data for **782 communities** and built a **Gap Index** that ranks how cut off each one is. We then turned the results into a dashboard that runs **offline**, because a tool for places with unreliable connectivity shouldn't need the internet.
+
+::: {.btn-row}
+<a href="../assets/dashboard/dashboard_offline.html" target="_blank">Open the dashboard</a>
+<a class="alt" href="https://github.com/chepngenohc/long-way-to-care" target="_blank">View the code</a>
+:::
+
+::: {.stat-row}
+::: {.stat}
+<span class="n">782</span><span class="l">remote communities analysed</span>
+:::
+::: {.stat}
+<span class="n">91</span><span class="l">remote health clinics</span>
+:::
+::: {.stat}
+<span class="n">55%</span><span class="l">with no recorded call coverage</span>
+:::
+::: {.stat}
+<span class="n">~4 hrs</span><span class="l">median drive to nearest hospital</span>
+:::
+:::
+
+## The question
+
+For each remote community: can people call for help, how long does it take to reach a clinic, and how long to reach a hospital? And which communities and clinics should be prioritised?
+
+## The data
+
+All sources are public. Each was cleaned, matched to communities by location, and merged into one dataset.
+
+- [Mobile phone coverage in remote NT areas, 2022 (NT Government)](https://data.nt.gov.au/dataset/f39b9805-e333-4ce3-abae-d3a7e56284fa/resource/65a7e5d8-ac73-44e8-b87c-d691653d86b3/download/mobile-coverage-all-sites.xlsx)
+- [Remote communities with 3G/4G mobile coverage, 2021 (NT Government)](https://data.nt.gov.au/dataset/remote-communities-with-mobile-coverage/resource/51f89385-b9d4-468e-b271-8fba918d6975)
+- [ACCC Mobile Infrastructure Report, 2025 site registers](https://data.gov.au/data/dataset/accc-mobile-infrastructure-report-data-release)
+- [Remote health services contact list (NT Government)](https://nt.gov.au/wellbeing/remote-health/remote-health-services)
+- [National Healthdirect Health Facilities](https://researchdata.edu.au/national-healthdirect-health-facilities/3425583)
+- [BoM tropical cyclone tracks](https://www.bom.gov.au/clim_data/IDCKMSTM0S.csv)
+- [National Roads (Digital Atlas of Australia)](https://digital.atlas.gov.au/datasets/national-roads-2)
+- [ADII First Nations digital inclusion](https://digitalinclusionindex.org.au/first-nations-digital-inclusion/)
+- [AIHW potentially preventable hospitalisations](https://www.aihw.gov.au/reports/primary-health-care/potentially-preventable-hospitalisations-2017-2024/data)
+
+## The method
+
+1. **Cleaning and merging:** standardised names, handled missing values, and matched communities to coverage records, clinics, hospitals and roads.
+2. **Exploratory analysis:** tested distributions (most variables were not normally distributed), compared coverage across regions and settlement types, and checked how the risk factors related to each other.
+3. **Gap Index:** a transparent, rule-based score from 0 to 1 for each community, combining coverage, drive time to a clinic, drive time to a hospital, access to a sealed road and settlement type. This is a *composite indicator*, in the same family as the Human Development Index, not a machine learning model. There is no outcome to predict, so nothing is being fitted.
+4. **Dashboard:** one self-contained HTML file with search, a map, regional risk views and clinic load. Every chart, phone number and font is embedded, so it needs no internet connection.
+
+## What we found
+
+**Many communities have no recorded call coverage.** Of 782 communities, 429 (55%) could not be confirmed as able to call for help. Almost all of them (423) are simply absent from the coverage records.
+
+![Mobile coverage status across the 782 communities.](../assets/images/chart1_coverage_overview.png)
+
+::: {.callout-note}
+## What "no recorded coverage" means
+"Never recorded" is not the same as "confirmed no coverage." These communities don't appear in the coverage records, so their status is unknown and may be worse or better than the records suggest. We report them as a gap in the evidence, not as proven dead zones.
+:::
+
+**The gap isn't evenly spread.** The share of communities with no recorded call coverage is highest in Barkly (about 65%), then Big Rivers and East Arnhem (about 61% each), and lower in Central Australia and the Top End (about 49% and 48%).
+
+![Coverage status by region.](../assets/images/chart5_coverage_by_region.png)
+
+**Distance to care is large.** For communities with data, the median drive to the nearest clinic is 45 minutes (some are far longer), and the median drive to the nearest hospital is 236 minutes, nearly four hours.
+
+**Clinics carry very different loads.** Ranking clinics by how many communities can't call is not the same as ranking them by risk-weighted score. Some clinics move up once road access, drive time and settlement type are taken into account.
+
+![Clinic priority: headcount of communities that can't call versus the risk-weighted Gap Index score.](../assets/images/chart12_clinic_priority_comparison.png)
+
+## The dashboard
+
+<iframe class="dash-frame" src="../assets/dashboard/dashboard_offline.html" title="The Long Way to Care dashboard"></iframe>
+
+[Open the dashboard full screen →](../assets/dashboard/dashboard_offline.html){target="_blank"}
+
+## Limitations
+
+- The risk tiers are quartiles, so "Critical" means the worst-ranked quarter of communities, not a fixed threshold.
+- Coverage data comes from several years (2021, 2022 and 2025) and may not reflect current conditions.
+- Drive times are estimates, and they don't account for wet-season road closures or cyclone damage.
+- Clinic phone numbers and hours were correct when we collected them and may have changed.
+
+## Credit
+
+Built together with Cynthia Ebele Ikegbunam, working through each stage from data cleaning to the final dashboard, and presented at the CDU IT Code Fair 2026.
