@@ -4,7 +4,7 @@ title: "Contact"
 
 I'm open to internships, graduate roles and collaborations in data and analytics.
 
-- **Email:** [chepngenohc@gmail.com](mailto:chepngenohc@gmail.com) *(you can switch to a domain email later)*
+- **Email:** [chepngenohc@gmail.com](mailto:chepngenohc@gmail.com)
 - **LinkedIn:** [linkedin.com/in/chepngenoh-c-07548b108](https://www.linkedin.com/in/chepngenoh-c-07548b108)
 - **GitHub:** [chepngenohc](https://github.com/chepngenohc)
 
