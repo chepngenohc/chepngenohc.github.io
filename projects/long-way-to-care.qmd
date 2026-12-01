@@ -49,7 +49,7 @@ All sources are public. Each was cleaned, matched to communities by location, an
 
 1. **Cleaning and merging:** standardised names, handled missing values, and matched communities to coverage records, clinics, hospitals and roads.
 2. **Exploratory analysis:** tested distributions (most variables were not normally distributed), compared coverage across regions and settlement types, and checked how the risk factors related to each other.
-3. **Gap Index:** a transparent, rule-based score from 0 to 1 for each community, combining coverage, drive time to a clinic, drive time to a hospital, access to a sealed road and settlement type. This is a *composite indicator*, in the same family as the Human Development Index, not a machine learning model. There is no outcome to predict, so nothing is being fitted.
+3. **Gap Index:** a transparent, rule-based score from 0 to 1 for each community, built as the equal-weight average of four factors: recorded call coverage, drive time to the nearest clinic, drive time to the nearest hospital, and whether a sealed road route exists. We left settlement type out on purpose, because scoring a community worse for the kind of place it is raises a fairness problem, and a version that includes it ranked communities almost identically. This is a *composite indicator*, in the same family as the Human Development Index, not a machine learning model. There is no outcome to predict, so nothing is being fitted.
 4. **Dashboard:** one self-contained HTML file with search, a map, regional risk views and clinic load. Every chart, phone number and font is embedded, so it needs no internet connection.
 
 ## What we found

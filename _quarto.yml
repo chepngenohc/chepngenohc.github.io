@@ -4,10 +4,9 @@ project:
     - assets/dashboard/dashboard_offline.html
     - CNAME
 
-
 website:
-  site-url: https://chepngenohc.com
   title: "Chepngenoh Chepkwony"
+  site-url: https://chepngenohc.com
   favicon: assets/images/avatar.png
   navbar:
     background: "#ffffff"
